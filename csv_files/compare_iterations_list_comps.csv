@@ -1,0 +1,16 @@
+file,count_more,count_less,total_increase,avg_increase,num_refactored_files
+863_All_Nodes_Distance_K_in_Binary_Tree.py,50,0,50,1.0,50
+android_validation_constants_test.py,50,0,100,2.0,50
+bag_average.py,50,0,50,1.0,50
+canonicialize_masks.py,19,0,20,0.4,50
+color_msvc.py,22,0,22,0.44,50
+darts_cifar10_reader.py,0,0,0,0.0,50
+evaluate.py,50,0,50,1.0,50
+postal_codes.py,50,0,69,1.38,50
+sws2013_testset.py,50,0,100,2.0,50
+team.py,50,0,50,1.0,50
+test-size.py,0,0,0,0.0,50
+util.py,0,0,0,0.0,50
+utils_1.py,50,0,50,1.0,50
+uxy_ps.py,50,0,100,2.0,50
+XSSImageCheck.py,50,0,55,1.1,50
