@@ -26,6 +26,13 @@ for col in numeric_cols:
     base = base_df[col]
     refactored = refactored_df[col]
     paired = pd.DataFrame({'base': base, 'refactored': refactored}).dropna()
+    # print(paired)
+    
+    # Standard deviation of each column
+    std_base = paired['base'].std()
+    std_refactored = paired['refactored'].std()
+    print(f"STD ({col}) (base): {std_base:.4f}")
+    print(f"STD ({col}) (refactored): {std_refactored:.4f}")
 
     # stat, p = ttest_rel(paired['base'], paired['refactored'])
     # significant = p < 0.05
@@ -48,7 +55,7 @@ for col in numeric_cols:
 
 
 pval_df = pd.DataFrame(results)
-pval_df.to_csv(os.path.join(csv_folder, "selected_comparison_p_values.csv"), index=False)
+# pval_df.to_csv(os.path.join(csv_folder, "selected_comparison_p_values.csv"), index=False)
 print(pval_df.sort_values(by='p_value'))
 
 # # Plotting: Barplot comparing means of each metric
