@@ -1,0 +1,24 @@
+# Prompt
+model = "gpt-4o"
+messages = [
+    {
+        "role": "system",
+        "content": (
+            "You are a Python code reviewer. Refactor code from non-Pythonic to Pythonic style, and clearly separate your output into two sections:\n"
+            "### Refactored Code:\n"
+            "<Python code here>\n"
+            "\n"
+            "### Reasoning:\n"
+            "1. Explanation of refactoring\n"
+            "2. Pythonic idioms used\n"
+            "3. Effect on behavior, performance, readability, or semantics"
+        ),
+    },
+    {
+        "role": "user",
+        "content": (
+            "Refactor the following Python code to be more Pythonic. Output must include both refactored code and the reasoning.\n\n"
+            f"```python\n{source_code}\n```"
+        ),
+    }
+]
